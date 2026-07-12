@@ -1,0 +1,38 @@
+📊 Built a SOC Monitoring Lab using Splunk Enterprise SIEM.
+
+👉🏻 I'm currently Last two or three days thinking about how soc analysis lab create, what's required for lab. Some troubleshooting and thinking after finally i create my first soc analysis lab.
+
+👉🏻 Project Overview
+
+Created a hands-on SOC environment to monitor endpoint activity, collect security logs, and perform threat analysis using Splunk Enterprise SIEM.
+
+👉🏻 Lab Implementation:
+
+✅ Configured Windows endpoint log collection
+✅ Integrated security event logs into Splunk
+✅ Created SPL queries for investigation
+✅ Monitored suspicious behaviors and security events
+
+🛠 Tools & Technologies:
+
+🔹 Splunk Enterprise
+🔹 Windows Event Viewer
+🔹 Sysmon
+🔹 PowerShell Logging
+🔹 SPL (Search Processing Language)
+
+🔎 Detection Use Cases:
+
+• Multiple failed login attempts
+• Suspicious PowerShell execution
+• Process creation monitoring
+• User activity analysis
+
+📚 Skills Developed:
+
+• SIEM Monitoring
+• Log Analysis
+• Threat Detection
+• SOC Analyst Workflow
+
+⚔️ Hands-on Practice more than Theory 
